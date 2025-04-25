@@ -1,0 +1,13 @@
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configurações do ambiente virtual
+venv/
+.env
